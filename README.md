@@ -228,7 +228,8 @@ robot-telemetry-diagnostics/
 ├── reports/
 │   ├── normal_run_report.txt
 │   ├── warning_run_report.txt
-│   └── critical_run_report.txt
+│   ├── critical_run_report.txt
+│   └── Week_1_Report.docx  # formatted Week 1 project report
 │
 ├── src/
 │   ├── __init__.py
@@ -319,16 +320,17 @@ Message: No persistent warning detected: 0/10 readings were warnings.
 
 ## 📄 Diagnostic Reports
 
-The repository includes three curated sample reports:
+The repository includes three curated sample diagnostic outputs and the formatted Week 1 project report:
 
 ```text
 reports/
 ├── normal_run_report.txt
 ├── warning_run_report.txt
-└── critical_run_report.txt
+├── critical_run_report.txt
+└── Week_1_Report.docx
 ```
 
-Generated report files are generally ignored by Git, while these three sample reports are explicitly kept under version control as project examples.
+[Open or download the Week 1 project report](reports/Week_1_Report.docx). Generated diagnostic `.txt` reports are generally ignored by Git, while the three sample reports and the Week 1 DOCX are kept under version control.
 
 ## 🧪 Running Tests
 
